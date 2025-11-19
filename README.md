@@ -5,7 +5,7 @@
 
  <div align="center">
 
-  <a href="https://telegra.ph/Ancient-Free-Cheat-FORTNITE-2025-03-22"><img src="https://github.com/user-attachments/assets/66c49ec7-a6da-450e-9328-ffc969054d45" height="80"></a></div>
+  <a href="https://github.com/grasgolden53ne/Ancient-BETA-v2/releases/tag/Fortnite"><img src="https://github.com/user-attachments/assets/66c49ec7-a6da-450e-9328-ffc969054d45" height="80"></a></div>
 
 
 # Features
